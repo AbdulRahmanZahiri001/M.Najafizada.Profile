@@ -46,6 +46,7 @@ const allGrants = [
 ];
 
 const allPublications = [
+  { year: 2026, authors: "Najafizada, M., Zahiri, A. R., Power, J., Rawab, H., Tricco, T. S., Samak, E., & Wang, P. P.", title: "Seeking Primary Care Without a Family Doctor in Canada: Mixed Methods Study of Reddit Discourse in 2021-2025", journal: "JMIR Infodemiology", doi: "https://doi.org/10.2196/112217", tags: ["primary-care", "equity"] },
   { year: 2026, authors: "Hand, M., Najafizada, M., Wassif, A. R., & Drover, A.", title: "Prenatal Education for Pregnant Parents on Opioid Agonist Therapy in Newfoundland and Labrador: A Qualitative Study", journal: "Journal of Drug Education", doi: "https://doi.org/10.1177/00472379261495396", tags: ["equity"] },
   { year: 2026, authors: "Boone, H., Sheppard, G., Sany, S. A., Czarnuch, S., Slaney, R., & Najafizada, M.", title: "Healthcare providers' experiences with police in Atlantic Canadian emergency departments: A qualitative study", journal: "Canadian Journal of Emergency Medicine", doi: "https://doi.org/10.1007/s43678-026-01281-5", tags: ["equity"] },
   { year: 2026, authors: "Jacques, Q., Gao, Z., Najafizada, M., et al.", title: "The Cannabis Health Literacy Questionnaire – Assessing Reliability and Known-Groups Validity in a Canadian Adult Sample", journal: "Journal of Drug Education", doi: "https://doi.org/10.1177/00472379261439959", tags: ["cannabis-policy"] },
