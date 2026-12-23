@@ -470,8 +470,8 @@ aside select option,aside select optgroup{background:#1F2937;color:#D1D5DB}
     <div class="cc"><div class="accent"></div><div class="cc-h"><div><p>Podcast · Digital Voices</p><p class="s">Short episodes on the findings</p></div><span class="badge gold">Episode 1</span></div>
       <div class="cc-b"><div class="player"><button class="play" type="button" id="ep1-btn" aria-label="Play episode 1" style="border:0;cursor:pointer"><svg viewBox="0 0 16 16"><path id="ep1-icon" d="M4 2l10 6-10 6z"/></svg></button>
         <div class="m"><b>Episode 1 · Seeking Primary Care Without a Family Doctor in Canada</b><audio id="ep1" preload="metadata" src="podcast-ep1.mp3"></audio>
-          <input type="range" id="ep1-seek" min="0" max="1305" value="0" step="1" aria-label="Position in episode" style="width:100%;accent-color:#52C5B6;cursor:pointer;margin:0">
-          <small id="ep1-time">0:00 / 21:45</small></div></div>
+          <input type="range" id="ep1-seek" min="0" max="1352" value="0" step="1" aria-label="Position in episode" style="width:100%;accent-color:#52C5B6;cursor:pointer;margin:0">
+          <small id="ep1-time">0:00 / 22:32</small></div></div>
       <p class="note">Narrated with an AI clone of Dr. Najafizada's voice.</p></div></div>
     <div class="grid g4">
       <div class="kpi find" style="--a:var(--teal)"><b>Waitlist life</b><p>Years on registries with no word.</p></div>
@@ -781,7 +781,7 @@ function copy(btnId,srcId,statusId){$(btnId).addEventListener("click",()=>{const
   try{navigator.clipboard.writeText(src.textContent.trim()).then(()=>st.textContent="Copied.",fb)}catch(e){fb()}})}
 copy("copy-cite","cite-text","cite-status");copy("copy-email","email","email-status");
 (function(){const a=$("ep1"),b=$("ep1-btn"),ic=$("ep1-icon"),sk=$("ep1-seek"),tm=$("ep1-time");
-  const mmss=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0"),dur=()=>isFinite(a.duration)&&a.duration?a.duration:1305;
+  const mmss=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0"),dur=()=>isFinite(a.duration)&&a.duration?a.duration:1352;
   const paint=()=>{const on=!a.paused;ic.setAttribute("d",on?"M3 2h4v12H3zM9 2h4v12H9z":"M4 2l10 6-10 6z");b.setAttribute("aria-label",on?"Pause episode 1":"Play episode 1");ic.parentNode.style.marginLeft=on?"0":"3px"};
   const tick=()=>{sk.max=Math.floor(dur());sk.value=Math.floor(a.currentTime);tm.textContent=mmss(a.currentTime)+" / "+mmss(dur())};
   b.addEventListener("click",()=>{if(a.paused){const p=a.play();if(p&&p.catch)p.catch(()=>{tm.textContent="Could not play the audio."})}else a.pause()});
